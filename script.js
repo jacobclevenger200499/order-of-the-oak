@@ -95,10 +95,6 @@ const chapters = [
         You have until five o’clock to claim your delivery.
       </p>
     `,
-    task: `
-      Examine the seven lines at the bottom of your physical
-      letter. Enter the hidden destination.
-    `,
     answer: "TRACTOR",
     hints: [
       "Where things begin can matter more than where they end.",
