@@ -741,7 +741,7 @@ function render() {
       ${chapter.label} · SECURE TRANSMISSION
     </div>
     <h1>${chapter.title}</h1>
-    <p class="location">⌖ ${chapter.location}</p>
+    
     ${chapter.story}
   `;
 
