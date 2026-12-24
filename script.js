@@ -95,6 +95,9 @@ const chapters = [
         You have until five o’clock to claim your delivery.
       </p>
     `,
+    task: `
+      Goodluck! Work Fast!
+    `,
     answer: "TRACTOR",
     hints: [
       "Where things begin can matter more than where they end.",
