@@ -77,31 +77,28 @@ const chapters = [
     label: "RECRUITMENT",
     story: `
       <p>
-        Liam and Emma, your Christmas delivery has disappeared
-        from its usual place.
+        Liam and Emma, by now you will have noticed that
+        this is no ordinary Christmas delivery.
       </p>
       <p>
-        For generations, the Order of the Oak has protected
-        a secret tradition on this farm. This Christmas Eve,
-        you have been chosen to follow its trail.
+        For generations, the Order of the Oak has kept
+        its promises quietly. Today, one of those
+        promises belongs to you.
       </p>
       <p>
-        Five fragments will lead you to the secure vault.
-        Inside the vault is the combination to the Keeper’s
-        dispatch box. Inside that box are your final instructions.
+        Your letter is the first piece of a trail left
+        across the farm. Follow it together.
       </p>
       <p>
-        Your investigation begins at four o’clock.
-        You have until five o’clock to claim your delivery.
+        At four o’clock, your investigation begins.
+        By five, the Keeper will be expecting you.
       </p>
     `,
-    task: `
-      Goodluck! Work Fast!
-    `,
+    task: "Where does the letter lead?",
     answer: "TRACTOR",
     hints: [
-      "Where things begin can matter more than where they end.",
-      "Look at the first letter of each of the seven lines.",
+      "The seven lines at the bottom of your letter hide a destination.",
+      "Where things begin matters. Look at the first letter of each line.",
       "Read those first letters from top to bottom."
     ]
   },
@@ -112,113 +109,96 @@ const chapters = [
     label: "FIELD REPORT 01",
     story: `
       <p>
-        At first light, someone crossed the farm carrying a
-        package marked with your names. They paused beside
-        this tractor, checked their instructions, and
-        disappeared behind the barn.
+        Before sunrise, someone paused beside this tractor
+        with a parcel tucked beneath one arm.
+        Your names were written on it.
       </p>
       <p>
-        Four members of the Order were on the grounds.
-        Only one matches the witness’s testimony.
+        By the time our investigator arrived,
+        the stranger was gone.
       </p>
       <p>
-        One investigator should read the testimony while
-        the other examines the personnel records.
-        Compare your findings before submitting an answer.
+        An envelope was left behind.
+        Inside are the few details our witness remembers.
+      </p>
+      <p>
+        Somewhere among those records is the person
+        you are looking for.
       </p>
     `,
-    task: `
-      Find the evidence envelope. Identify the person who
-      carried the package and enter their two-digit ID.
-    `,
+    task: "Enter the suspect’s identification number.",
     answer: "71",
     hints: [
-      "First eliminate anyone whose hat and boots do not match.",
-      "The person was not carrying something that produces light.",
-      "The Courier matches all three details. Check the ID on that card."
+      "Compare the witness statement with the four personnel records.",
+      "The hat and boots must match. The object cannot produce light, and the ID must be odd.",
+      "The Courier matches the testimony. Check the identification number on that card."
     ]
   },
 
   {
     title: "The four-legged informant",
-    location: "Radar’s box, outside his pen",
+    location: "Radar’s station",
     label: "SURVEILLANCE REPORT",
     story: `
       <p>
-        The Courier left the barn, but someone noticed.
-        Our observer can detect a visitor before anyone
-        opens a door. His name belongs to a system that
-        tracks what others cannot see.
+        The Courier passed the barn believing nobody
+        had noticed.
       </p>
       <p>
-        Agent Radar intercepted a message and recovered
-        a key dropped along the route.
+        But Agent Radar misses very little.
       </p>
       <p>
-        His envelope contains six decoder wheels.
-        Only one uses the correct setting for his station.
-        Use the calibration clue to choose it.
+        His report reached us with six decoder wheels
+        and a key. Apparently, our Courier was
+        less careful than he thought.
       </p>
       <p>
-        Find each intercepted letter on the outer ring.
-        Read the matching letter directly inward.
-        Keep the same decoder for the entire message.
-      </p>
-      <p>
-        The enclosed key belongs to your next destination.
-        Identify that destination before using it.
+        Radar’s message names the next stop.
+        The key will be useful when you get there.
       </p>
     `,
-    task: `
-      Use Radar’s printed report and one of the six printed
-      decoder wheels. Enter the decoded destination.
-    `,
+    task: "Enter the destination hidden in Radar’s report.",
     answer: "MUSTANG",
     hints: [
-      "The station’s guardian is Radar. Consider the tracks he leaves.",
-      "Count each paw once: one pair at the front and one pair behind.",
-      "Choose decoder 4. Read the outer letter, then its inner partner."
+      "The calibration clue tells you which printed decoder to choose. Think about Radar’s paws.",
+      "Radar has four paws, so choose decoder 4. Find each message letter on its outer ring.",
+      "Read the letter directly inward from each outer letter. Keep decoder 4 for all seven letters."
     ]
   },
 
   {
     title: "The getaway vehicle",
-    location: "The trunk of the 1965 Mustang",
+    location: "The 1965 Mustang",
     label: "COURIER TRANSPORT FILE",
     story: `
       <p>
-        Radar’s intercepted message identifies the Mustang.
-        Take the recovered key to the car and open its trunk
-        with your supervising grown-up.
+        The old Mustang stands silent.
+        Somewhere inside is a record of the
+        Courier’s Christmas Eve journey.
       </p>
       <p>
-        Inside is a damaged transportation log.
-        The Courier’s movements are hidden among its
-        scattered pieces.
+        Radar’s recovered key fits the trunk.
       </p>
       <p>
-        Reassemble the document, then compare it with this
-        recovered radio transmission:
+        What remains of the transport file is waiting
+        there, scattered into pieces.
+      </p>
+      <p>
+        One brief radio transmission survived:
       </p>
       <blockquote>
-        “I left after half past nine, but before the midday
-        bell. My cargo was neither equipment nor ordinary
-        supplies. No one signed to confirm its arrival.”
+        “I left after half past nine, but before the
+        midday bell. My cargo was neither equipment
+        nor ordinary supplies. No one signed to
+        confirm its arrival.”
       </blockquote>
-      <p>
-        The destination on the matching row tells you
-        where the investigation continues.
-      </p>
     `,
-    task: `
-      Enter the departure time from the matching row
-      using four digits.
-    `,
+    task: "Enter the departure time using four digits.",
     answer: "1140",
     hints: [
-      "Put the entire transportation log together first.",
-      "Find a departure after 9:30 and before noon, with an unconfirmed delivery.",
-      "The classified shipment left at 11:40."
+      "Reassemble the torn transportation log from the trunk.",
+      "Compare the radio message with the rows. You need a departure after 9:30 and before noon, with an unconfirmed delivery.",
+      "The classified shipment left at 11:40. Enter 1140; its destination is your next stop."
     ]
   },
 
@@ -228,39 +208,34 @@ const chapters = [
     label: "INVENTOR’S ARCHIVE",
     story: `
       <p>
-        The transport log leads to Grampa’s shop.
-        The package has moved again, but the inventor
-        left a message protected by his old machine.
+        The transport record ends here.
+        Your delivery has already moved on.
+      </p>
+      <p>
+        Among the inventor’s belongings lie four
+        unfamiliar pieces and two pages from
+        an old notebook.
+      </p>
+      <p>
+        One page holds his calculations.
+        The other remembers a traveler’s
+        Christmas Eve journey.
       </p>
       <blockquote>
-        “My machine has two secrets: what each piece is
-        worth, and where each piece belongs.”
+        “A machine remembers what its maker puts into it.
+        Mine remembers the way home.”
       </blockquote>
       <p>
-        Find the four symbol cards and both documents.
-        Use Document A to discover the value of each symbol.
-      </p>
-      <p>
-        Document B tells the story of a traveler making
-        a Christmas Eve delivery. Arrange the symbols
-        from left to right in the order he encounters
-        their matching objects.
-      </p>
-      <p>
-        One of you can work out the values while the other
-        follows the journey. Bring your findings together
-        to restore the machine.
+        Below the inscription, four empty positions
+        wait to be filled.
       </p>
     `,
-    task: `
-      Arrange the four physical cards. Enter their hidden
-      values from left to right.
-    `,
+    task: "Enter the inventor’s four-digit assembly code.",
     answer: "8316",
     hints: [
-      "For the values: begin with the square and triangle, then work out the circle and star.",
-      "For the order: the traveler sees a star, reaches a mountain, looks through a square window, then passes a round wheel.",
-      "The values are star 8, triangle 3, square 1, and circle 6. Follow the traveler’s order."
+      "Document A reveals each symbol’s number. Document B reveals the order of the symbols.",
+      "Start with the square and triangle values, then calculate the circle and star. Arrange the cards in the order the traveler encounters their matching objects.",
+      "The journey goes star, mountain, square window, round wheel. Their values are 8, 3, 1, 6."
     ]
   },
 
@@ -270,48 +245,41 @@ const chapters = [
     label: "FINAL VAULT AUTHENTICATION",
     story: `
       <p>
-        The restored machine reveals a page from
-        the Order’s founding journal:
+        The inventor’s machine stirs.
+        A folded journal page slips free.
       </p>
       <blockquote>
-        “We entrusted our final secret to a guardian
-        whose arms stretch over the farm and whose feet
-        lie beneath it. Return to the place where the
-        Order took root.”
+        “We chose a guardian whose arms would shelter
+        our children, and whose roots would remember
+        our footsteps long after we were gone.”
       </blockquote>
       <p>
-        At the oak tree, find the envelope beside the
-        locked dispatch box. It contains the final
-        fragment and the Christmas stable register.
+        Beneath the old oak, a sealed dispatch box
+        waits beside an envelope.
       </p>
       <p>
-        <strong>Your final fragment is 6. Its origin is OAK.</strong>
+        The envelope bears the final fragment:
+        <strong>6</strong>.
       </p>
       <p>
-        Your five fragments are stall numbers.
-        Visit those stalls in the order you discovered
-        their numbers, beginning at the tractor.
+        Inside is a Christmas stable register.
+        Across its cover, someone has written:
       </p>
+      <blockquote>
+        “Every stop mattered. Every number has a place.
+        Remember the journey that brought you here.”
+      </blockquote>
       <p>
-        Solve each chosen stall’s clue to identify its
-        reindeer. Count the letters in that name.
-        Write those five counts in the same order.
-      </p>
-      <p>
-        Those five digits open the secure vault.
-        Leave the other stalls undisturbed.
+        The secure vault awaits your combination.
       </p>
     `,
-    task: `
-      Use your recovered fragments and the printed
-      stable register to work out the five-digit vault code.
-    `,
+    task: "Enter the five-digit vault combination.",
     answer: "65767",
     type: "vault",
     hints: [
-      "The route was tractor, Radar, Mustang, shop, oak. Use the fragment from each location in that order.",
-      "Visit stalls 7, 2, 9, 4, 6. For the storm riddles: the flash is Blitzen, and the booming reply is Donner.",
-      "The selected names are Dasher, Vixen, Prancer, Donner, Blitzen. Count the letters in each."
+      "Your fragments identify stalls. Choose them in the order you visited the tractor, Radar, Mustang, shop, and oak.",
+      "Visit stalls 7, 2, 9, 4, 6. Identify each reindeer, then count the letters in its name. Each count supplies one digit.",
+      "The names, in order, are Dasher, Vixen, Prancer, Donner, Blitzen. Blitzen is the flash; Donner is the booming reply. Their name lengths give 65767."
     ]
   },
 
@@ -321,18 +289,18 @@ const chapters = [
     label: "VAULT OPEN",
     story: `
       <p>
-        Christmas authentication accepted.
-        The secure vault recognizes your investigation.
+        The vault’s heavy door swings open.
+        Inside rests a single dispatch.
       </p>
+      <blockquote>
+        “To the two who followed the trail:
+        you have earned the right to break
+        the Keeper’s final seal.”
+      </blockquote>
       <p>
-        You followed the Courier, recovered the records,
-        restored the inventor’s machine, and identified
-        the Keeper’s Christmas team.
-      </p>
-      <p>
-        One final seal remains. The physical box beside
-        you contains instructions entrusted to the
-        Order’s newest recruits.
+        Beneath the message are five digits.
+        On the physical box beside you,
+        five numbered wheels await them.
       </p>
     `,
     type: "dispatch"
@@ -340,21 +308,24 @@ const chapters = [
 
   {
     title: "The final delivery",
-    location: "Follow the letter inside the dispatch box",
+    location: "The Keeper awaits",
     label: "KEEPER AUTHENTICATION",
     story: `
       <p>
-        Read the letter from the physical box together.
-        It tells you where to find the Keeper and how
-        to authenticate yourselves.
+        Inside the box lies a letter addressed
+        to you both.
       </p>
       <p>
-        Keep those instructions with you.
-        The Keeper will be waiting for the correct response.
+        At last, the Order’s secret is yours to read.
       </p>
       <p>
-        Only confirm completion after the Keeper has
-        handed you your Christmas delivery.
+        Somewhere nearby, the Keeper has been waiting
+        for this moment. Take the letter with you.
+        There is one final conversation to have.
+      </p>
+      <p>
+        Return here once your Christmas delivery
+        is safely in your hands.
       </p>
     `,
     type: "keeper"
