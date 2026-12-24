@@ -635,7 +635,7 @@ function updateInventory() {
       return `
         <div class="fragment">
           ${found ? fragment.digit : "?"}
-          <small>${fragment.location}</small>
+          <small>${found ? fragment.location : "Undiscovered"}</small>
         </div>
       `;
     })
